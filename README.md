@@ -4,9 +4,10 @@
 
 - 飞书官方 [`larksuite/cli`](https://github.com/larksuite/cli) 的 25 个 Agent Skills（`lark-*`）
 - Obsidian 官方 [`obsidianmd/obsidian-skills`](https://github.com/obsidianmd/obsidian-skills) 的 7 个技能：`obsidian-markdown`、`obsidian-cli`、`obsidian-bases`、`json-canvas`、`obsidian-headless`、`defuddle`、`knap`
+- Godot 4.8 社区技能 [`EL4CTEO/godot-skills`](https://github.com/EL4CTEO/godot-skills) 全部 23 个技能：`godot-core` 起点，以及 `godot-gdscript`、`godot-csharp`、`godot-3d`、`godot-2d`、`godot-ui`、`godot-physics`、`godot-animation`、`godot-shaders-vfx`、`godot-audio`、`godot-networking`、`godot-performance`、`godot-export-platforms`、`godot-testing-debug`、`godot-navigation-ai`、`godot-procedural`、`godot-migration`、`godot-narrative`、`godot-modding-dlc`、`godot-game-feel`、`godot-addons`、`godot-architecture`、`godot-input`
 - Blender 3D 建模相关的 5 个技能：`blender-modeler`（迭代建模工作流）、`blender-modeling-modifiers`、`blender-geometry-nodes`、`blender-python-scripting`、`blender-scene-rendering`
 
-后续持续补充好用、可审计的技能。Blender 官方目前只提供 MCP Server（[blender.org/lab/mcp-server](https://www.blender.org/lab/mcp-server/)，仓库中没有 `SKILL.md`），所以这里的 Blender 技能来自社区 MIT 许可项目，并在 `NOTICE.md` 标明固定 commit 与来源。
+后续持续补充好用、可审计的技能。Blender 官方目前只提供 MCP Server（[blender.org/lab/mcp-server](https://www.blender.org/lab/mcp-server/)，仓库中没有 `SKILL.md`），所以这里的 Blender 技能来自社区 MIT 许可项目；Godot 官方 `godotengine` 组织目前也没有发布 `SKILL.md`，Godot 技能来自社区 MIT 项目 `EL4CTEO/godot-skills`。两者都在 `NOTICE.md` 标明固定 commit 与来源，`official: false`。
 
 ## 结构
 
@@ -80,6 +81,7 @@ sources/<repo>/       上游 LICENSE 与来源声明
 - 本仓库的索引与构建脚本采用 MIT 许可（见 `LICENSE`）。
 - `skills/lark-*` 来自 [`larksuite/cli`](https://github.com/larksuite/cli)（MIT），原样收录；上游许可见 `sources/larksuite-cli/LICENSE`。
 - `skills/obsidian-*`、`skills/json-canvas`、`skills/defuddle`、`skills/knap` 来自 [`obsidianmd/obsidian-skills`](https://github.com/obsidianmd/obsidian-skills)（MIT，v1.2.4）：从 `plugins/obsidian/skills/` 原样复制，每个技能附带上游 `LICENSE`；上游许可见 `sources/obsidianmd-obsidian-skills/LICENSE`。
+- `skills/godot-*` 来自 [`EL4CTEO/godot-skills`](https://github.com/EL4CTEO/godot-skills)（MIT，v2.1.0，commit `94f4bc9`）：从 `skills/` 原样复制，每个技能附带上游 `LICENSE`；上游许可见 `sources/el4cteo-godot-skills/LICENSE`。要求 Godot 4.8+；脚本类技能另需 Python 3.9+。
 - `skills/blender-modeler` 来自 [`calebrisc/blender-modeler`](https://github.com/calebrisc/blender-modeler)（MIT）；仅收 `SKILL.md`、`references/`、`scripts/` 与 `LICENSE`，省略示例图与测试。
 - `skills/blender-modeling-modifiers`、`skills/blender-geometry-nodes`、`skills/blender-python-scripting`、`skills/blender-scene-rendering` 来自 [`ra100/blender-claude-plugin`](https://github.com/ra100/blender-claude-plugin)（MIT）；为独立打包将 `docs/blender-mcp-setup.md` 的相对路径改为 `references/blender-mcp-setup.md`。
 - 本仓库不包含任何账号、密钥或用户数据。

@@ -32,6 +32,11 @@
       "icon": "code"
     },
     {
+      "id": "game",
+      "name": "游戏开发",
+      "icon": "puzzle"
+    },
+    {
       "id": "creative",
       "name": "3D 与创意",
       "icon": "box"
@@ -74,6 +79,14 @@
       "author": "Obsidian",
       "license": "MIT",
       "official": true
+    },
+    "el4cteo-godot-skills": {
+      "name": "Godot Agent Skills (社区)",
+      "repo": "EL4CTEO/godot-skills",
+      "url": "https://github.com/EL4CTEO/godot-skills",
+      "author": "EL4CTEO",
+      "license": "MIT",
+      "official": false
     }
   },
   "distribution": {
@@ -934,6 +947,588 @@
         ]
       },
       "dependsOn": []
+    },
+    {
+      "id": "godot-2d",
+      "name": "Godot 2D 游戏",
+      "summary": "2D 游戏：像素/高清设置、TileMapLayer 地形与物理分块、Parallax2D、Camera2D、Y-sort、2D 光照与法线、AnimatedSprite2D 与性能。",
+      "description": "2D games in Godot 4.8 - pixel-art and HD setup, TileMapLayer (cells, terrains, custom data, runtime tiles, physics chunking), Parallax2D, Camera2D (limits, smoothing, shake), y-sort and z-index, 2D lights and normal maps, AnimatedSprite2D, one-way platforms, custom drawing, many-sprite performance. Use for platformers, top-down, tile-based or any 2D scene.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "2D",
+        "TileMap",
+        "像素"
+      ],
+      "icon": "box",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [
+        "godot-core"
+      ],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-3d",
+      "name": "Godot 3D 游戏",
+      "summary": "3D 渲染与玩法：Forward+/Mobile/Compatibility、Environment 与 GI、材质、glTF/Blender 导入、LOD、相机、GridMap/CSG 关卡与交互。",
+      "description": "3D in Godot 4.8, look and play - renderer matrix (Forward+/Mobile/Compatibility), Environment, lights, GI, materials, glTF/Blender import suffixes, LOD, texture streaming, HDR output, plus third-person/orbit/top-down/RTS cameras (SpringArm3D), camera-relative movement, GridMap and CSG levels, interactables. Use for 3D scenes, lighting, model import, cameras, controllers or level building.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "3D",
+        "渲染",
+        "关卡"
+      ],
+      "icon": "box",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-addons",
+      "name": "Godot 插件与编辑器开发",
+      "summary": "查找/评估/安装插件（Asset Store、GDExtension 兼容、平台二进制、精选列表），以及用 @tool、EditorScript、EditorPlugin、EditorDock、导入/导出插件和 GDExtension 开发工具。",
+      "description": "Addons and editor tooling for Godot 4.8 - find, vet, install and maintain plugins (Asset Store, GDExtension compatibility, platform binaries, curated list), and build your own with @tool scripts, EditorScript, EditorPlugin, EditorDock docks and main screens, inspector/import/export plugins, undo/redo, GDExtension. Use when adding or fixing addons or writing editor plugins, docks or importers.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "插件",
+        "编辑器",
+        "GDExtension"
+      ],
+      "icon": "plug",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot",
+          "python3"
+        ]
+      }
+    },
+    {
+      "id": "godot-animation",
+      "name": "Godot 动画",
+      "summary": "AnimationPlayer/AnimationTree 状态机与混合空间、根运动、方法/音频轨道、Tween 配方、骨骼与 IK 框架、LookAt/骨骼约束与程序动画。",
+      "description": "Animation in Godot 4.8 - AnimationPlayer and libraries, AnimationTree (state machines, blend spaces, one-shots, observer signals), root motion, method/audio tracks, Tween recipes with tween_await, skeletons, the IK framework (TwoBoneIK3D, FABRIK3D, CCDIK3D, SplineIK3D), LookAt/bone constraints, procedural animation. Use for character animation, cutscenes, UI motion or IK.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "动画",
+        "AnimationTree",
+        "IK"
+      ],
+      "icon": "sparkle",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-architecture",
+      "name": "Godot 项目架构",
+      "summary": "可扩展的项目结构：按功能分目录、场景组合与组件、autoload 与事件总线、自定义 Resource、状态机、场景切换、存档与依赖注入。",
+      "description": "Structure Godot 4.8 projects that scale - feature-based folders, scene composition and components, when to use autoloads, event bus, custom Resources as data, state machines, scene switching and loading screens, save/load (safe formats), groups and dependency injection, mixed GDScript + C# projects. Use when starting a project, adding a system, or refactoring Godot code.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "架构",
+        "autoload",
+        "Resource"
+      ],
+      "icon": "layers",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [
+        "godot-core"
+      ],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-audio",
+      "name": "Godot 音频",
+      "summary": "音频总线与效果、线性/dB 音量、SFX 播放器与随机化、3D 定位音频、Area 混响、自适应音乐、程序音频与捕获、导入/循环与 Web 播放类型。",
+      "description": "Audio in Godot 4.8 - bus layout and effects, volume in linear vs dB, SFX players with polyphony and randomization, 3D positional audio (attenuation, doppler, Area reverb buses), adaptive music with AudioStreamInteractive/Synchronized/Playlist, procedural audio and capture, import/loop settings, web playback type. Use for sound effects, music systems, mixers or audio settings menus.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "音频",
+        "混音",
+        "3D 音效"
+      ],
+      "icon": "broadcast",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-core",
+      "name": "Godot 核心入口",
+      "summary": "起点：从已安装引擎查询精确 API、无头运行/导入/冒烟测试、安全编辑场景、项目检查与 4.8 变化/3.x 陷阱；路由到其他 godot-* 技能。",
+      "description": "Start here for any Godot 4.8 task (GDScript or C#/.NET). Exact API lookup from the installed engine, headless run/import/smoke tests, safe scene editing, project inspection, 4.5-4.8 changes and Godot 3 traps, and routing to the specialized godot-* skills. Use for any Godot, .gd, .cs, .tscn or project.godot request.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "核心",
+        "API",
+        "测试"
+      ],
+      "icon": "rocket",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": true,
+      "version": "2.1.0",
+      "dependsOn": [
+        "godot-csharp",
+        "godot-gdscript",
+        "godot-testing-debug"
+      ],
+      "requires": {
+        "bins": [
+          "godot",
+          "python3"
+        ]
+      }
+    },
+    {
+      "id": "godot-csharp",
+      "name": "Godot C# / .NET",
+      "summary": "Godot 4.8 C#/.NET 10：csproj/SDK、partial 类与源生成器、信号断开、Variant/集合封送、异步 ToSignal、GDScript 互操作与构建错误。",
+      "description": "Godot 4.8 C#/.NET done right - csproj/SDK setup (.NET 10), partial classes and source generators, [Export]/[Signal]/[GlobalClass]/[Tool], C# signals and events that must be disconnected (ObjectDisposedException), StringName caching, Variant/collections marshaling, async ToSignal, GDScript interop, culture bugs, no web export, dotnet build errors as JSON. Use for any .cs file.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "C#",
+        ".NET",
+        "脚本"
+      ],
+      "icon": "code",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot",
+          "python3"
+        ]
+      }
+    },
+    {
+      "id": "godot-export-platforms",
+      "name": "Godot 导出与发布",
+      "summary": "导出预设、模板、无头 CLI 导出、PCK/补丁、签名、GitHub Actions、Windows/macOS/Linux/Android/iOS/Web/服务器平台注意事项、移动端与 Web 线程/COOP/COEP。",
+      "description": "Ship Godot 4.8 games - export presets, templates, headless CLI export, PCK/patches, signing, GitHub Actions CI, platform notes (Windows, macOS, Linux, Android, iOS, Web, server), plus phone and browser behavior - safe areas, touch, app lifecycle, back button, battery, permissions, purchases, Web threads and COOP/COEP hosting. Use when exporting, signing, setting up CI, or for mobile/Web builds.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "导出",
+        "发布",
+        "CI"
+      ],
+      "icon": "rocket",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [
+        "godot-ui"
+      ],
+      "requires": {
+        "bins": [
+          "godot",
+          "python3"
+        ]
+      }
+    },
+    {
+      "id": "godot-game-feel",
+      "name": "Godot 游戏手感",
+      "summary": "打击感与 juice：基于 trauma 的屏幕震动、顿帧与慢动作、受击闪白着色器、缩放拉伸与缓动 Tween、击退、FOV 冲击、伤害数字、随机音效、手柄震动与预告片录制。",
+      "description": "Game feel and juice in Godot 4.8 - trauma-based screen shake (2D and 3D), hit-stop and slow motion via Engine.time_scale, hit flash shaders, squash and stretch and easing via Tweens, knockback, FOV kicks, damage numbers, randomized sound, rumble, UI juice through offset_transform, accessibility toggles, and recording trailers in Movie Maker. Use when actions feel flat or weak.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "手感",
+        "打击感",
+        "Tween"
+      ],
+      "icon": "flame",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-gdscript",
+      "name": "GDScript 脚本",
+      "summary": "静态类型 GDScript：类型数组/字典、信号与 await、setter、@export/@abstract、lambda、match、错误修复与真实引擎编译检查。",
+      "description": "Write correct, statically typed GDScript for Godot 4.8 - script layout, typing (typed arrays and dictionaries), signals and await, setters, @export annotations, @abstract and variadic functions, lambdas, match, static members, error fixes, plus a real-engine compile check of all .gd files. Use when writing, reviewing or fixing any .gd file.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "GDScript",
+        "脚本",
+        "编译检查"
+      ],
+      "icon": "code",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [
+        "godot-core"
+      ],
+      "requires": {
+        "bins": [
+          "godot",
+          "python3"
+        ]
+      }
+    },
+    {
+      "id": "godot-input",
+      "name": "Godot 输入",
+      "summary": "键盘鼠标、手柄与触控：InputMap、_input vs _unhandled_input、带死区的模拟移动、运行时改键与存档、按键提示、震动、陀螺仪、触控板与手势。",
+      "description": "Input in Godot 4.8 for keyboard/mouse, gamepads and touch - InputMap actions, _input vs _unhandled_input, analog movement with deadzones, runtime rebinding with save/load, button prompts per device, vibration, gyro aiming, gamepad touchpads, touch gestures, long press, VirtualJoystick, mouse capture. Use for controls, key bindings, controller support or mobile touch input.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "输入",
+        "手柄",
+        "触控"
+      ],
+      "icon": "keyboard",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [
+        "godot-core"
+      ],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-migration",
+      "name": "Godot 迁移与升级",
+      "summary": "升级/移植到 Godot 4.8：Godot 3→4 转换、GDScript 2.0、C# partial/ .NET 10、着色器、TileMap/物理变更、4.0–4.7→4.8 破坏性变化，以及 Unity/Unreal 概念映射与 API 扫描。",
+      "description": "Upgrade or port a project to Godot 4.8 - Godot 3 to 4 (converter, GDScript 2.0, C# partial classes, shaders, TileMap, physics), 4.0-4.7 to 4.8 breaking changes, C# csproj, SDK and .NET 10 bumps, and Unity or Unreal concept mapping to Godot nodes, scenes, signals and Resources. Includes a scanner that lists every stale API in a project. Use when upgrading, porting or converting a project.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "迁移",
+        "升级",
+        "Unity"
+      ],
+      "icon": "swap",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [
+        "godot-core"
+      ],
+      "requires": {
+        "bins": [
+          "godot",
+          "python3"
+        ]
+      }
+    },
+    {
+      "id": "godot-modding-dlc",
+      "name": "Godot Mod 与 DLC",
+      "summary": "资源包（PCK/ZIP）与 load_resource_pack、mod 目录/清单/加载顺序、注册表与 mod API、运行时加载图片/音频/glTF/字体、PCKPacker、Steam Workshop、DLC 与增量补丁。",
+      "description": "Mod support, DLC and patches in Godot 4.8 - resource packs (PCK/ZIP) with load_resource_pack, load timing and file overrides, mod folders, manifests and load order, registries and a mod API, runtime loading of images, audio, glTF and fonts, PCKPacker mod tools, Godot Mod Loader, Steam Workshop, DLC packs, delta patches, security limits. Use for mods, user content, DLC or patching.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "Mod",
+        "DLC",
+        "PCK"
+      ],
+      "icon": "puzzle",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-narrative",
+      "name": "Godot 叙事与对话",
+      "summary": "对话、任务与剧情状态：Dialogic/Yarn Spinner/Ink 与自定义 Resource 选型、打字机 RichTextLabel、手柄焦点选择、头像语音、条件标记、任务日志与过场动画。",
+      "description": "Dialogue, quests and story state in Godot 4.8 - choosing Dialogue Manager, Dialogic, Yarn Spinner or Ink versus custom Resource dialogue, typewriter RichTextLabel boxes, choices with gamepad focus, portraits and voice blips, conditions and flags, quest logs, barks, cutscenes with Tween.tween_await, localized and accessible dialogue. Use for NPC conversations, branching stories or visual novels.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "对话",
+        "任务",
+        "过场"
+      ],
+      "icon": "note",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-navigation-ai",
+      "name": "Godot 寻路与 AI",
+      "summary": "2D/3D 寻路与游戏 AI：NavigationRegion/Agent、运行时烘焙、避障、链接与障碍、NavigationServer 查询、AStarGrid2D/AStar3D、敌人状态机、行为树与感知。",
+      "description": "Pathfinding and game AI in Godot 4.8 (2D and 3D) - NavigationRegion/NavigationAgent, navmesh baking at runtime, avoidance, links and obstacles, NavigationServer queries, AStarGrid2D/AStar3D for grids and graphs, enemy state machines, behavior trees, utility AI, perception (sight, hearing), LimboAI and Beehave. Use for enemies, NPCs, pathfinding or AI behavior.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "寻路",
+        "AI",
+        "行为树"
+      ],
+      "icon": "diagram",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-networking",
+      "name": "Godot 联机",
+      "summary": "ENet/WebSocket/WebRTC 高层多人、服务端权威、@rpc/[Rpc] 模式、MultiplayerSpawner/Synchronizer 复制、认证、无头服务器、插值与安全规则，以及 HTTP/REST 和 TCP/UDP。",
+      "description": "Networking in Godot 4.8 - high-level multiplayer (ENet, WebSocket, WebRTC), server-authoritative design, @rpc / [Rpc] modes, MultiplayerSpawner and MultiplayerSynchronizer replication, authority, authentication, dedicated headless servers, interpolation, security rules, plus HTTPRequest/REST, raw TCP/UDP/WebSocket. Use for online or LAN multiplayer, co-op, lobbies, or calling web APIs.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "联机",
+        "RPC",
+        "HTTP"
+      ],
+      "icon": "globe",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-performance",
+      "name": "Godot 性能优化",
+      "summary": "性能分析与修复：分析器/监视器、帧预算、MultiMesh 与服务器 API、WorkerThreadPool 与线程组、GDScript/C# 热路径、绘制调用、LOD、物理成本与内存泄漏。",
+      "description": "Find and fix performance problems in Godot 4.8 - profilers and monitors, frame budgets, MultiMesh and server APIs for thousands of objects, WorkerThreadPool and thread groups, GDScript/C# hot paths, draw calls, lights, LOD, physics cost, loading and memory leaks. Use when the game stutters, FPS is low, loading is slow or memory grows.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "性能",
+        "优化",
+        "MultiMesh"
+      ],
+      "icon": "gauge",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-physics",
+      "name": "Godot 物理",
+      "summary": "2D/3D 物理（Jolt 默认）：CharacterBody 移动与平台/斜坡、RigidBody、Area、碰撞层/掩码、射线与形状查询、物理插值、关节与布娃娃。",
+      "description": "Physics in Godot 4.8 (2D and 3D, Jolt default) - choosing body types, CharacterBody movement and floors/slopes/platforms, RigidBody forces and freezing, Area triggers, collision layers/masks, raycasts and shape queries, physics interpolation, ragdolls (PhysicalBoneSimulator3D), joints, Jolt differences and settings. Use for movement, collisions, triggers, projectiles, vehicles or ragdolls.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "物理",
+        "Jolt",
+        "碰撞"
+      ],
+      "icon": "box",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-procedural",
+      "name": "Godot 程序化生成",
+      "summary": "随机种子、FastNoiseLite 地形与生物群系、TileMapLayer 地牢/洞穴、波函数坍缩、泊松散布、权重掉落表、SurfaceTool/ArrayMesh 高度图与多线程区块流式加载。",
+      "description": "Procedural generation in Godot 4.8 - seeded RandomNumberGenerator, FastNoiseLite terrain and biomes, TileMapLayer generation (cellular automata caves, BSP and random-walk dungeons, terrains), wave function collapse, Poisson-disc scattering, weighted loot tables, SurfaceTool/ArrayMesh heightmaps plus HeightMapShape3D, threaded chunk streaming. Use for random levels, terrain or runtime meshes.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "程序化",
+        "地形",
+        "地牢"
+      ],
+      "icon": "grid",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
+    },
+    {
+      "id": "godot-shaders-vfx",
+      "name": "Godot 着色器与 VFX",
+      "summary": "着色器语言（spatial/canvas_item/particles/sky/fog）、实例/全局 uniform、屏幕/深度纹理、溶解/描边/水/卡通效果、GPU 粒子、Trail3D 与无头着色器校验。",
+      "description": "Shaders and VFX in Godot 4.8 - shading language (spatial, canvas_item, particles, sky, fog), instance/global uniforms, screen/depth textures, stencil_mode, includes, ready effects (dissolve, outline, water, toon), GPU particles, Trail3D trails, compositor effects, shader stutter fixes, headless shader validation. Use for .gdshader files, material effects, particles or trails.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "着色器",
+        "粒子",
+        "VFX"
+      ],
+      "icon": "sparkle",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [],
+      "requires": {
+        "bins": [
+          "godot",
+          "python3"
+        ]
+      }
+    },
+    {
+      "id": "godot-testing-debug",
+      "name": "Godot 测试与调试",
+      "summary": "GdUnit4 与 gdUnit4Net 单元/场景测试、mock、信号断言、输入模拟、无头 JSON 结果、调试器断点、自定义 Logger、回溯与错误分析。",
+      "description": "Test and debug Godot 4.8 projects - GdUnit4 (GDScript) and gdUnit4Net (C#) with verified versions, unit/scene-runner tests, mocks, signal asserts, input simulation, headless runs as JSON, debugger, breakpoints, custom Logger, backtraces, reading errors. Use when writing or running tests, or tracking down bugs and crashes.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "测试",
+        "调试",
+        "GdUnit4"
+      ],
+      "icon": "bug",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [
+        "godot-core",
+        "godot-csharp",
+        "godot-gdscript"
+      ],
+      "requires": {
+        "bins": [
+          "godot",
+          "python3"
+        ]
+      }
+    },
+    {
+      "id": "godot-ui",
+      "name": "Godot UI",
+      "summary": "响应式 UI：锚点与容器、拉伸设置、安全区、Theme、UI 音效、手柄/键盘焦点、RichTextLabel、本地化、可访问性与拖放。",
+      "description": "Build Godot 4.8 user interfaces that work on PC, mobile and console - anchors and containers, responsive stretch settings, safe areas, Themes, UI sounds, gamepad/keyboard focus navigation, offset_transform animation, RichTextLabel, localization, accessibility (screen readers), drag and drop, HUD over 3D. Use for menus, HUDs, inventories, settings screens or any Control node work.",
+      "category": "game",
+      "tags": [
+        "Godot",
+        "UI",
+        "Theme",
+        "焦点"
+      ],
+      "icon": "columns",
+      "source": "el4cteo-godot-skills",
+      "official": false,
+      "featured": false,
+      "version": "2.1.0",
+      "dependsOn": [
+        "godot-core"
+      ],
+      "requires": {
+        "bins": [
+          "godot"
+        ]
+      }
     }
   ]
 }

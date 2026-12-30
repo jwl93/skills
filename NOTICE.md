@@ -15,6 +15,14 @@
 - 收录范围：`plugins/obsidian/skills/` 下全部 7 个官方技能（`obsidian-markdown`、`obsidian-cli`、`obsidian-bases`、`json-canvas`、`obsidian-headless`、`defuddle`、`knap`），原样复制，每个技能附带上游 `LICENSE`。
 - 许可：MIT，版权归 Steph Ango (@kepano) / Obsidian；见 `sources/obsidianmd-obsidian-skills/LICENSE`。
 
+## EL4CTEO/godot-skills
+
+- 仓库：https://github.com/EL4CTEO/godot-skills
+- 版本：v2.1.0（commit `94f4bc909ae102d491c8e20521fccd480fdff365`，2026-12-26）
+- 收录范围：`skills/godot-*` 全部 23 个 Godot 4.8 社区 Agent Skills，原样复制，每个技能附带上游 `LICENSE`。
+- 许可：MIT，版权归 EL4CTEO；见 `sources/el4cteo-godot-skills/LICENSE`。
+- 说明：Godot 官方组织 `godotengine` 目前未发布 `SKILL.md` 形式的 Agent Skill；此为社区技能，`official: false`。
+
 ## calebrisc/blender-modeler
 
 - 仓库：https://github.com/calebrisc/blender-modeler
