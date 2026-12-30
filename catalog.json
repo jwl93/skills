@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "name": "jwl93 技能库",
-  "description": "自维护的 AI Agent 技能库，目前收录飞书官方 lark-cli skills，后续持续补充好用、可审计的技能。",
+  "description": "自维护的 AI Agent 技能库，目前收录飞书官方 lark-cli 与 Blender 3D 建模技能，后续持续补充好用、可审计的技能。",
   "repo": "jwl93/skills",
   "homepage": "https://github.com/jwl93/skills",
   "updatedAt": "2026-12-30",
@@ -30,6 +30,11 @@
       "id": "dev",
       "name": "开发扩展",
       "icon": "code"
+    },
+    {
+      "id": "creative",
+      "name": "3D 与创意",
+      "icon": "box"
     }
   ],
   "sources": {
@@ -40,6 +45,22 @@
       "author": "LarkSuite",
       "license": "MIT",
       "official": true
+    },
+    "ra100-blender-skills": {
+      "name": "Blender Skills (社区)",
+      "repo": "ra100/blender-claude-plugin",
+      "url": "https://github.com/ra100/blender-claude-plugin",
+      "author": "ra100",
+      "license": "MIT",
+      "official": false
+    },
+    "calebrisc-blender-modeler": {
+      "name": "Blender Modeler (社区)",
+      "repo": "calebrisc/blender-modeler",
+      "url": "https://github.com/calebrisc/blender-modeler",
+      "author": "Cale Briscoe",
+      "license": "MIT",
+      "official": false
     }
   },
   "distribution": {
@@ -656,6 +677,96 @@
           "lark-cli"
         ]
       }
+    },
+    {
+      "id": "blender-modeler",
+      "name": "Blender 建模工作流",
+      "summary": "规范 → 粗模 → 测量检查 → 多视图评审的迭代建模流程，支持无头 Blender 与已有模型加特征。",
+      "description": "面向 Blender 4.2+（在 5.2 测试）的完整建模流程技能：先写规格与尺寸，再维护单一可编辑 model.py，通过几何检查器测量穿插/悬空/破面，渲染 8 个固定视角评审并迭代；也支持在大型既有网格上切槽、布线、开腔与安装。自带 modelkit、check_geometry、render_views 等脚本。",
+      "category": "creative",
+      "tags": [
+        "Blender",
+        "3D",
+        "建模",
+        "bpy"
+      ],
+      "icon": "box",
+      "source": "calebrisc-blender-modeler",
+      "official": false,
+      "featured": true,
+      "version": "2026.10",
+      "dependsOn": []
+    },
+    {
+      "id": "blender-modeling-modifiers",
+      "name": "Blender 建模修改器",
+      "summary": "Blender 5.x 修改器、bmesh 网格编辑、布尔、阵列、镜像、倒角与雕刻设置。",
+      "description": "覆盖约 50 个修改器与 bmesh 程序化建模 API，包含 Blender 5.1 布尔加速、Corrective Flip Normals、硬表面与重拓扑流程；优先使用官方 Blender MCP Server，无 MCP 时回退到 bpy 脚本。",
+      "category": "creative",
+      "tags": [
+        "Blender",
+        "修改器",
+        "bmesh",
+        "bpy"
+      ],
+      "icon": "layers",
+      "source": "ra100-blender-skills",
+      "official": false,
+      "featured": false,
+      "version": "2026.04"
+    },
+    {
+      "id": "blender-geometry-nodes",
+      "name": "Blender 几何节点",
+      "summary": "约 373 个几何节点、程序化建模、Bone Info、String to Curves 与体积网格。",
+      "description": "Blender 5.x 几何节点与程序化建模专家参考：节点目录、字段类型、SVD、String to Curves、Bone Info 等，附完整节点与 Python API 参考。",
+      "category": "creative",
+      "tags": [
+        "Blender",
+        "几何节点",
+        "程序化"
+      ],
+      "icon": "diagram",
+      "source": "ra100-blender-skills",
+      "official": false,
+      "featured": false,
+      "version": "2026.04"
+    },
+    {
+      "id": "blender-python-scripting",
+      "name": "Blender Python 脚本",
+      "summary": "Blender 5.x bpy 脚本、自定义操作符、面板、插件、上下文与属性系统。",
+      "description": "Blender 5.x Python 脚本专家参考：自定义 operator、UI 面板、插件开发、context 管理、handler/timer、属性系统、批处理与数据模型；适配 Blender 5.1 的 Python 3.13。",
+      "category": "creative",
+      "tags": [
+        "Blender",
+        "Python",
+        "bpy",
+        "插件"
+      ],
+      "icon": "code",
+      "source": "ra100-blender-skills",
+      "official": false,
+      "featured": false,
+      "version": "2026.04"
+    },
+    {
+      "id": "blender-scene-rendering",
+      "name": "Blender 场景渲染",
+      "summary": "Cycles/EEVEE 渲染、灯光、相机、色彩管理、合成与导入导出。",
+      "description": "Blender 5.x 场景渲染技能：Cycles 与 EEVEE 设置、灯光与相机布置、AgX/OpenColorIO、AVIF/HTJ2K EXR 输出、glTF/FBX/OBJ/STL/USD 导入导出与链接。",
+      "category": "creative",
+      "tags": [
+        "Blender",
+        "渲染",
+        "Cycles",
+        "EEVEE"
+      ],
+      "icon": "image",
+      "source": "ra100-blender-skills",
+      "official": false,
+      "featured": false,
+      "version": "2026.04"
     }
   ]
 }

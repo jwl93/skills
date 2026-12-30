@@ -1,6 +1,11 @@
 # jwl93 技能库
 
-自维护的 AI Agent 技能库（[Tern 技能市场](https://github.com/jwl93/tern-related/tree/main/plugins/skill-market) 的默认数据源）。目前收录飞书官方 [`larksuite/cli`](https://github.com/larksuite/cli) 的 25 个 Agent Skills，后续持续补充好用、可审计的技能。
+自维护的 AI Agent 技能库（[Tern 技能市场](https://github.com/jwl93/tern-related/tree/main/plugins/skill-market) 的默认数据源）。目前收录：
+
+- 飞书官方 [`larksuite/cli`](https://github.com/larksuite/cli) 的 25 个 Agent Skills（`lark-*`）
+- Blender 3D 建模相关的 5 个技能：`blender-modeler`（迭代建模工作流）、`blender-modeling-modifiers`、`blender-geometry-nodes`、`blender-python-scripting`、`blender-scene-rendering`
+
+后续持续补充好用、可审计的技能。Blender 官方目前只提供 MCP Server（[blender.org/lab/mcp-server](https://www.blender.org/lab/mcp-server/)，仓库中没有 `SKILL.md`），所以这里的 Blender 技能来自社区 MIT 许可项目，并在 `NOTICE.md` 标明固定 commit 与来源。
 
 ## 结构
 
@@ -73,4 +78,6 @@ sources/<repo>/       上游 LICENSE 与来源声明
 
 - 本仓库的索引与构建脚本采用 MIT 许可（见 `LICENSE`）。
 - `skills/lark-*` 来自 [`larksuite/cli`](https://github.com/larksuite/cli)（MIT），原样收录；上游许可见 `sources/larksuite-cli/LICENSE`。
+- `skills/blender-modeler` 来自 [`calebrisc/blender-modeler`](https://github.com/calebrisc/blender-modeler)（MIT）；仅收 `SKILL.md`、`references/`、`scripts/` 与 `LICENSE`，省略示例图与测试。
+- `skills/blender-modeling-modifiers`、`skills/blender-geometry-nodes`、`skills/blender-python-scripting`、`skills/blender-scene-rendering` 来自 [`ra100/blender-claude-plugin`](https://github.com/ra100/blender-claude-plugin)（MIT）；为独立打包将 `docs/blender-mcp-setup.md` 的相对路径改为 `references/blender-mcp-setup.md`。
 - 本仓库不包含任何账号、密钥或用户数据。
