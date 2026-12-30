@@ -1,0 +1,661 @@
+{
+  "schema": 2,
+  "name": "jwl93 技能库",
+  "description": "自维护的 AI Agent 技能库，目前收录飞书官方 lark-cli skills，后续持续补充好用、可审计的技能。",
+  "repo": "jwl93/skills",
+  "homepage": "https://github.com/jwl93/skills",
+  "updatedAt": "2026-12-30",
+  "categories": [
+    {
+      "id": "base",
+      "name": "基础",
+      "icon": "shield"
+    },
+    {
+      "id": "comm",
+      "name": "消息沟通",
+      "icon": "message"
+    },
+    {
+      "id": "docs",
+      "name": "文档与数据",
+      "icon": "doc"
+    },
+    {
+      "id": "office",
+      "name": "办公协作",
+      "icon": "clock"
+    },
+    {
+      "id": "dev",
+      "name": "开发扩展",
+      "icon": "code"
+    }
+  ],
+  "sources": {
+    "larksuite-cli": {
+      "name": "飞书官方 lark-cli",
+      "repo": "larksuite/cli",
+      "url": "https://github.com/larksuite/cli",
+      "author": "LarkSuite",
+      "license": "MIT",
+      "official": true
+    }
+  },
+  "distribution": {
+    "type": "zip",
+    "urls": [
+      "https://cdn.jsdelivr.net/gh/jwl93/skills@main/dist/{id}.zip",
+      "https://raw.githubusercontent.com/jwl93/skills/main/dist/{id}.zip"
+    ]
+  },
+  "skills": [
+    {
+      "id": "lark-shared",
+      "name": "飞书通用基础",
+      "summary": "应用配置、认证登录、身份切换、权限与安全规则；所有飞书技能的前置依赖。",
+      "category": "base",
+      "tags": [
+        "飞书",
+        "基础",
+        "认证"
+      ],
+      "icon": "shield",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [],
+      "version": "1.1.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-im",
+      "name": "飞书消息",
+      "summary": "收发消息与群聊管理：回复、搜索聊天记录、群成员、交互卡片与表情回应。",
+      "category": "comm",
+      "tags": [
+        "飞书",
+        "消息",
+        "群聊"
+      ],
+      "icon": "message",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": true,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-doc",
+      "name": "飞书云文档",
+      "summary": "创建、读取、更新、搜索飞书云文档（Markdown）。",
+      "category": "docs",
+      "tags": [
+        "飞书",
+        "文档",
+        "Markdown"
+      ],
+      "icon": "doc",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": true,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ],
+        "skills": [
+          "lark-shared"
+        ]
+      }
+    },
+    {
+      "id": "lark-markdown",
+      "name": "飞书 Markdown 文件",
+      "summary": "创建、读取、局部 patch 与覆盖更新云盘中的原生 Markdown 文件。",
+      "category": "docs",
+      "tags": [
+        "飞书",
+        "Markdown",
+        "云盘"
+      ],
+      "icon": "markdown",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.2.2",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-wiki",
+      "name": "飞书知识库",
+      "summary": "知识空间、节点与知识库文档管理。",
+      "category": "docs",
+      "tags": [
+        "飞书",
+        "知识库",
+        "Wiki"
+      ],
+      "icon": "files",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.3",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-base",
+      "name": "飞书多维表格",
+      "summary": "多维表格、字段、记录、视图、仪表盘与数据聚合分析。",
+      "category": "docs",
+      "tags": [
+        "飞书",
+        "多维表格",
+        "数据库"
+      ],
+      "icon": "database",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": true,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.2.23",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-sheets",
+      "name": "飞书电子表格",
+      "summary": "创建、读取、写入、追加、查找与导出电子表格。",
+      "category": "docs",
+      "tags": [
+        "飞书",
+        "表格",
+        "Excel"
+      ],
+      "icon": "grid",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "3.5.2",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-slides",
+      "name": "飞书演示文稿",
+      "summary": "创建和管理演示文稿、读取内容，以及新增或删除幻灯片页面。",
+      "category": "docs",
+      "tags": [
+        "飞书",
+        "幻灯片",
+        "PPT"
+      ],
+      "icon": "canvas",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-whiteboard",
+      "name": "飞书画板",
+      "summary": "查询、导出并编辑飞书云文档中的画板，支持多种格式更新画板内容。",
+      "category": "docs",
+      "tags": [
+        "飞书",
+        "画板",
+        "图表"
+      ],
+      "icon": "palette",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-drive",
+      "name": "飞书云盘",
+      "summary": "上传、下载文件，管理权限、评论与分享。",
+      "category": "docs",
+      "tags": [
+        "飞书",
+        "云盘",
+        "文件"
+      ],
+      "icon": "folder-open",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-note",
+      "name": "飞书笔记（兼容入口）",
+      "summary": "兼容别名：按上游说明转发到 lark-meeting 技能处理。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "笔记",
+        "兼容"
+      ],
+      "icon": "note",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-meeting"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ],
+        "skills": [
+          "lark-meeting"
+        ]
+      }
+    },
+    {
+      "id": "lark-calendar",
+      "name": "飞书日历",
+      "summary": "日程创建与更新、议程查看、忙闲查询、时间建议与会议室查找。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "日历",
+        "日程"
+      ],
+      "icon": "calendar",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": true,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-meeting",
+      "name": "飞书会议",
+      "summary": "查询会议与参会人、会议产物、逐字稿分析与妙记。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "会议",
+        "妙记"
+      ],
+      "icon": "mic",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-mail",
+      "name": "飞书邮箱",
+      "summary": "浏览、搜索、阅读邮件，发送、回复、转发与草稿管理。",
+      "category": "comm",
+      "tags": [
+        "飞书",
+        "邮箱",
+        "邮件"
+      ],
+      "icon": "inbox",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-contact",
+      "name": "飞书通讯录",
+      "summary": "按姓名、邮箱或手机号搜索用户并获取用户信息。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "通讯录",
+        "联系人"
+      ],
+      "icon": "users",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-task",
+      "name": "飞书任务",
+      "summary": "任务、任务清单、子任务、提醒与成员分配。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "任务",
+        "待办"
+      ],
+      "icon": "list-checks",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-okr",
+      "name": "飞书 OKR",
+      "summary": "查询、创建、更新 OKR，管理目标、关键结果、对齐与进展记录。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "OKR",
+        "目标"
+      ],
+      "icon": "gauge",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-approval",
+      "name": "飞书审批",
+      "summary": "审批任务查询、同意/拒绝/转交审批任务、撤回与抄送审批实例。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "审批",
+        "工作流"
+      ],
+      "icon": "clipboard",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.2.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-attendance",
+      "name": "飞书考勤",
+      "summary": "查询个人考勤打卡记录。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "考勤",
+        "打卡"
+      ],
+      "icon": "clock",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-event",
+      "name": "飞书事件订阅",
+      "summary": "WebSocket 实时事件订阅，支持正则路由与 Agent 友好格式。",
+      "category": "comm",
+      "tags": [
+        "飞书",
+        "事件",
+        "WebSocket"
+      ],
+      "icon": "broadcast",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-openapi-explorer",
+      "name": "OpenAPI 探索",
+      "summary": "从官方文档库探索未被 lark-cli 封装的原生飞书 OpenAPI。",
+      "category": "dev",
+      "tags": [
+        "飞书",
+        "OpenAPI",
+        "开发"
+      ],
+      "icon": "compass",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-skill-maker",
+      "name": "飞书技能制作",
+      "summary": "自定义飞书 skill 的创建框架与规范。",
+      "category": "dev",
+      "tags": [
+        "飞书",
+        "技能",
+        "框架"
+      ],
+      "icon": "wand",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-apps",
+      "name": "妙搭应用",
+      "summary": "妙搭（Spark/Miaoda）应用创建、本地全栈开发、云端部署与创意设计。",
+      "category": "dev",
+      "tags": [
+        "飞书",
+        "妙搭",
+        "应用开发"
+      ],
+      "icon": "rocket",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    },
+    {
+      "id": "lark-workflow-meeting-summary",
+      "name": "会议纪要工作流",
+      "summary": "会议纪要汇总与结构化报告。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "会议",
+        "工作流"
+      ],
+      "icon": "flow",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared",
+        "lark-meeting"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ],
+        "skills": [
+          "lark-meeting"
+        ]
+      }
+    },
+    {
+      "id": "lark-workflow-standup-report",
+      "name": "日程待办摘要工作流",
+      "summary": "编排日历与任务，生成指定日期的日程与未完成任务摘要。",
+      "category": "office",
+      "tags": [
+        "飞书",
+        "日程",
+        "工作流"
+      ],
+      "icon": "flow",
+      "source": "larksuite-cli",
+      "official": true,
+      "featured": false,
+      "dependsOn": [
+        "lark-shared"
+      ],
+      "version": "1.0.0",
+      "requires": {
+        "bins": [
+          "lark-cli"
+        ]
+      }
+    }
+  ]
+}
