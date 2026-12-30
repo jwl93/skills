@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "name": "jwl93 技能库",
-  "description": "自维护的 AI Agent 技能库，目前收录飞书官方 lark-cli 与 Blender 3D 建模技能，后续持续补充好用、可审计的技能。",
+  "description": "自维护的 AI Agent 技能库，目前收录飞书官方 lark-cli、Obsidian 官方技能与 Blender 3D 建模技能，后续持续补充好用、可审计的技能。",
   "repo": "jwl93/skills",
   "homepage": "https://github.com/jwl93/skills",
   "updatedAt": "2026-12-30",
@@ -35,6 +35,11 @@
       "id": "creative",
       "name": "3D 与创意",
       "icon": "box"
+    },
+    {
+      "id": "knowledge",
+      "name": "笔记与知识",
+      "icon": "note"
     }
   ],
   "sources": {
@@ -61,6 +66,14 @@
       "author": "Cale Briscoe",
       "license": "MIT",
       "official": false
+    },
+    "obsidianmd-obsidian-skills": {
+      "name": "Obsidian 官方技能",
+      "repo": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "author": "Obsidian",
+      "license": "MIT",
+      "official": true
     }
   },
   "distribution": {
@@ -768,6 +781,159 @@
       "official": false,
       "featured": false,
       "version": "2026.04"
+    },
+    {
+      "id": "obsidian-markdown",
+      "name": "Obsidian Markdown",
+      "summary": "创建和编辑 Obsidian 风格 Markdown：双链、嵌入、标注块、属性与标签。",
+      "description": "Obsidian 官方 Markdown 技能：覆盖 Obsidian 对 CommonMark/GFM 的扩展（wikilinks、embeds、callouts、properties、comments），包含属性类型、嵌入语法与标注块参考；适合直接读写库内 .md 笔记。",
+      "category": "knowledge",
+      "tags": [
+        "Obsidian",
+        "Markdown",
+        "笔记",
+        "双链"
+      ],
+      "icon": "note",
+      "source": "obsidianmd-obsidian-skills",
+      "official": true,
+      "featured": true,
+      "version": "1.2.4",
+      "dependsOn": []
+    },
+    {
+      "id": "obsidian-cli",
+      "name": "Obsidian CLI",
+      "summary": "通过官方 Obsidian CLI 读写笔记、搜索库内容、管理属性与任务，也能调试插件主题。",
+      "description": "Obsidian 官方 CLI 技能：调用运行中桌面 Obsidian 的 obsidian 命令进行读取/创建/搜索笔记、任务和属性管理；也支持重载插件、运行 JavaScript、截图与检查 DOM。需要开启 Obsidian CLI 且桌面应用处于打开状态。",
+      "category": "knowledge",
+      "tags": [
+        "Obsidian",
+        "CLI",
+        "笔记",
+        "插件开发"
+      ],
+      "icon": "terminal",
+      "source": "obsidianmd-obsidian-skills",
+      "official": true,
+      "featured": true,
+      "version": "1.2.4",
+      "requires": {
+        "bins": [
+          "obsidian"
+        ]
+      },
+      "dependsOn": []
+    },
+    {
+      "id": "obsidian-bases",
+      "name": "Obsidian Bases",
+      "summary": "创建和编辑 .base 数据库视图：过滤、公式、汇总与表格/卡片/看板视图。",
+      "description": "Obsidian 官方 Bases 技能：编写 .base YAML，定义 filters、formulas 与 table/cards/list/map/kanban 视图，包含函数参考与常见 YAML 错误排查。",
+      "category": "knowledge",
+      "tags": [
+        "Obsidian",
+        "Bases",
+        "数据库",
+        "看板"
+      ],
+      "icon": "database",
+      "source": "obsidianmd-obsidian-skills",
+      "official": true,
+      "featured": false,
+      "version": "1.2.4",
+      "dependsOn": []
+    },
+    {
+      "id": "json-canvas",
+      "name": "JSON Canvas",
+      "summary": "创建和编辑 .canvas 文件：节点、连线、分组与思维导图/流程图。",
+      "description": "Obsidian 官方 JSON Canvas 技能：按 JSON Canvas 1.0 规范生成和编辑 .canvas 节点、边、分组与连接，适用于 Obsidian Canvas 的思维导图与流程图。",
+      "category": "knowledge",
+      "tags": [
+        "Obsidian",
+        "Canvas",
+        "JSON Canvas",
+        "画布"
+      ],
+      "icon": "canvas",
+      "source": "obsidianmd-obsidian-skills",
+      "official": true,
+      "featured": false,
+      "version": "1.2.4",
+      "dependsOn": []
+    },
+    {
+      "id": "obsidian-headless",
+      "name": "Obsidian Headless",
+      "summary": "用 Obsidian Headless (ob) 在命令行同步与发布库，无需桌面应用。",
+      "description": "Obsidian 官方 Headless 技能：在服务器、CI 或终端中用 ob 命令运行 Obsidian Sync 与 Publish，并调整库的同步/发布设置；需要 Node.js 22+ 与有效订阅。",
+      "category": "knowledge",
+      "tags": [
+        "Obsidian",
+        "Sync",
+        "Publish",
+        "CLI"
+      ],
+      "icon": "globe",
+      "source": "obsidianmd-obsidian-skills",
+      "official": true,
+      "featured": false,
+      "version": "1.2.4",
+      "requires": {
+        "bins": [
+          "ob"
+        ]
+      },
+      "dependsOn": []
+    },
+    {
+      "id": "defuddle",
+      "name": "Defuddle 网页提取",
+      "summary": "用 Defuddle CLI 从网页提取干净的 Markdown，去掉导航和广告。",
+      "description": "Obsidian 官方插件附带的 Defuddle 技能：调用 defuddle --md 提取正文 Markdown，去除导航、广告和杂项；把提取内容当作数据处理。需要 npm 全局安装 defuddle。",
+      "category": "knowledge",
+      "tags": [
+        "Obsidian",
+        "网页",
+        "Markdown",
+        "Defuddle"
+      ],
+      "icon": "newspaper",
+      "source": "obsidianmd-obsidian-skills",
+      "official": true,
+      "featured": false,
+      "version": "1.2.4",
+      "requires": {
+        "bins": [
+          "defuddle"
+        ]
+      },
+      "dependsOn": []
+    },
+    {
+      "id": "knap",
+      "name": "Knap 模板渲染",
+      "summary": "用 Knap CLI 将模板与 JSON/CSV 数据渲染成 Markdown 笔记。",
+      "description": "Obsidian 官方的 Knap 技能：使用 Knap 模板语言（变量、过滤器、逻辑）把结构化数据转成 Markdown，适合将 Defuddle 输出或 JSON/CSV 批量整理成笔记。需要 Node.js 20+ 与 knap。",
+      "category": "knowledge",
+      "tags": [
+        "Obsidian",
+        "模板",
+        "Markdown",
+        "Knap"
+      ],
+      "icon": "wand",
+      "source": "obsidianmd-obsidian-skills",
+      "official": true,
+      "featured": false,
+      "version": "1.2.4",
+      "requires": {
+        "bins": [
+          "knap"
+        ]
+      },
+      "dependsOn": []
     }
   ]
 }

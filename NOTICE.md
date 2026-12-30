@@ -8,6 +8,13 @@
 - 许可：MIT，见 `sources/larksuite-cli/LICENSE`。
 - 版权归 LarkSuite 所有；本仓库仅作镜像收录与索引维护。
 
+## obsidianmd/obsidian-skills
+
+- 仓库：https://github.com/obsidianmd/obsidian-skills
+- 版本：v1.2.4（commit `43d0e1faa2c671b07264cfd5e2406d6f5745eba5`，2026-12-14）
+- 收录范围：`plugins/obsidian/skills/` 下全部 7 个官方技能（`obsidian-markdown`、`obsidian-cli`、`obsidian-bases`、`json-canvas`、`obsidian-headless`、`defuddle`、`knap`），原样复制，每个技能附带上游 `LICENSE`。
+- 许可：MIT，版权归 Steph Ango (@kepano) / Obsidian；见 `sources/obsidianmd-obsidian-skills/LICENSE`。
+
 ## calebrisc/blender-modeler
 
 - 仓库：https://github.com/calebrisc/blender-modeler
