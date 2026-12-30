@@ -66,6 +66,7 @@
   "distribution": {
     "type": "zip",
     "urls": [
+      "https://jwl93.github.io/skills/dist/{id}.zip",
       "https://cdn.jsdelivr.net/gh/jwl93/skills@main/dist/{id}.zip",
       "https://raw.githubusercontent.com/jwl93/skills/main/dist/{id}.zip"
     ]
